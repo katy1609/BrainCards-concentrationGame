@@ -1,0 +1,14 @@
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\obj\Debug\BrainCardsGame.csproj.AssemblyReference.cache
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\obj\Debug\BrainCardsGame.Properties.Resources.resources
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\obj\Debug\BrainCardsGame.csproj.GenerateResource.cache
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\obj\Debug\BrainCardsGame.csproj.CoreCompileInputs.cache
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\BrainCardsGame.exe.config
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\BrainCardsGame.exe
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\BrainCardsGame.pdb
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\obj\Debug\BrainCardsGame.exe
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\obj\Debug\BrainCardsGame.pdb
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\images\back\back.jpeg
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\images\cats\cat1.jpeg
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\images\cats\cat2.jpeg
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\images\cats\cat3.jpeg
+D:\BrainCards\BrainCardsGame\BrainCardsGame\BrainCardsGame\bin\Debug\images\cats\download.jpeg
